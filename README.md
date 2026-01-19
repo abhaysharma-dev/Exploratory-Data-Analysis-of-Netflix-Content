@@ -29,6 +29,7 @@ This project answers the following business and analytical questions:
 
 ## 📁 Project Structure
 
+```text
 Exploratory-Data-Analysis-of-Netflix-Content/
 │
 ├── csv/
@@ -44,9 +45,9 @@ Exploratory-Data-Analysis-of-Netflix-Content/
 │ └── netflix_project.ipynb
 │
 └── README.md
+```
 
 ---
-
 
 ## 📊 Key Visual Insights
 
